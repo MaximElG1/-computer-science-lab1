@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect width="1400" height="820" fill="#ffffff"/>
+<text x="700" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#172554">Логическая схема панели обработки обращений</text>
+<g font-family="Arial,sans-serif" font-size="20" text-anchor="middle">
+<rect x="60" y="130" width="230" height="105" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/><text x="175" y="174" fill="#0c4a6e">Клиент</text><text x="175" y="204" fill="#0c4a6e" font-size="16">внешняя форма</text>
+<rect x="390" y="130" width="260" height="105" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><text x="520" y="174" fill="#78350f">Retool Workflows</text><text x="520" y="204" fill="#78350f" font-size="16">Webhook / обработка</text>
+<rect x="770" y="130" width="260" height="105" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="900" y="174" fill="#14532d">База данных</text><text x="900" y="204" fill="#14532d" font-size="16">Customers + Tickets</text>
+<rect x="1080" y="390" width="260" height="115" rx="14" fill="#f3e8ff" stroke="#9333ea" stroke-width="2"/><text x="1210" y="435" fill="#581c87">Внешний сервис</text><text x="1210" y="465" fill="#581c87" font-size="16">CRM / уведомления API</text>
+<rect x="390" y="390" width="390" height="145" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="585" y="432" fill="#1e3a8a" font-weight="bold">Retool App Builder</text><text x="585" y="466" fill="#1e3a8a" font-size="16">Очередь обращений · карточка</text><text x="585" y="495" fill="#1e3a8a" font-size="16">клиенты · формы · действия</text>
+<rect x="60" y="410" width="230" height="105" rx="14" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="175" y="452" fill="#334155">Сотрудник</text><text x="175" y="482" fill="#334155" font-size="16">служба поддержки</text>
+</g>
+<g stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M290 182 H390"/><path d="M650 182 H770"/><path d="M900 235 V310 H585 V390"/><path d="M290 462 H390"/><path d="M780 462 H930 V182 H1030" opacity="0"/><path d="M780 430 H1210 V390"/><path d="M770 205 H1080 V430" opacity="0"/>
+<path d="M770 462 H860 V650 H900 V235"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#334155">
+<text x="340" y="165" text-anchor="middle">POST</text><text x="710" y="165" text-anchor="middle">проверка / запись</text><text x="615" y="290" text-anchor="middle">данные для интерфейса</text><text x="340" y="445" text-anchor="middle">работа в панели</text><text x="995" y="448" text-anchor="middle">уведомление REST</text>
+</g>
+<text x="700" y="760" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">Направления стрелок показывают основные потоки данных и действий пользователя.</text>
+</svg>
