@@ -1,0 +1,7 @@
+flowchart LR
+    Client[Клиент / внешняя форма] -->|POST JSON| Workflow[Retool Workflows<br/>Webhook и проверка данных]
+    Workflow -->|REST API: уведомление| Notify[Внешний сервис<br/>CRM / уведомления]
+    Workflow -->|создание нового обращения| DB[(База данных<br/>Customers + Tickets)]
+    Staff[Сотрудник поддержки] -->|работа в панели| App[Retool App Builder<br/>Очередь · карточка · клиенты]
+    DB -->|SELECT: чтение| App
+    App -->|UPDATE: изменение статуса и приоритета| DB

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L11 6 L1 11 Z" fill="#334155"/></marker>
+    <marker id="arrowStart" markerWidth="12" markerHeight="12" refX="2" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M11 1 L1 6 L11 11 Z" fill="#334155"/></marker>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/></filter>
+    <style>
+      .title{font:700 34px Arial,sans-serif;fill:#172554}.subtitle{font:17px Arial,sans-serif;fill:#64748b}
+      .node-title{font:700 23px Arial,sans-serif}.node-sub{font:17px Arial,sans-serif}
+      .line{fill:none;stroke:#334155;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+      .line-label{font:16px Arial,sans-serif;fill:#334155}.lane{font:700 15px Arial,sans-serif;letter-spacing:1.4px;fill:#94a3b8}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="#fff"/>
+  <text x="800" y="72" text-anchor="middle" class="title">Логическая схема панели обработки обращений</text>
+  <text x="800" y="108" text-anchor="middle" class="subtitle">Поступление обращения, работа сотрудника и обмен данными</text>
+  <text x="90" y="160" class="lane">ВХОДЯЩИЕ ОБРАЩЕНИЯ И УВЕДОМЛЕНИЯ</text>
+  <text x="90" y="475" class="lane">ВНУТРЕННЯЯ РАБОТА С ОБРАЩЕНИЕМ</text>
+
+  <path class="line" d="M350 270 H505" marker-end="url(#arrow)"/>
+  <path class="line" d="M850 270 H1110" marker-end="url(#arrow)"/>
+  <path class="line" d="M680 350 V415 H1290 V535" marker-end="url(#arrow)"/>
+  <path class="line" d="M350 665 H505" marker-end="url(#arrow)"/>
+  <path class="line" d="M930 610 H1110" marker-start="url(#arrowStart)"/>
+  <path class="line" d="M930 710 H1110" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="385" y="239" width="86" height="27" rx="8" fill="#fff"/><text x="428" y="258" text-anchor="middle" class="line-label">POST JSON</text>
+    <rect x="902" y="239" width="176" height="27" rx="8" fill="#fff"/><text x="990" y="258" text-anchor="middle" class="line-label">REST API · уведомление</text>
+    <rect x="865" y="397" width="290" height="28" rx="8" fill="#fff"/><text x="1010" y="417" text-anchor="middle" class="line-label">проверка и создание обращения</text>
+    <rect x="365" y="634" width="125" height="28" rx="8" fill="#fff"/><text x="427" y="654" text-anchor="middle" class="line-label">работа в панели</text>
+    <rect x="964" y="576" width="128" height="27" rx="8" fill="#fff"/><text x="1028" y="595" text-anchor="middle" class="line-label">SELECT · чтение</text>
+    <rect x="965" y="676" width="128" height="27" rx="8" fill="#fff"/><text x="1029" y="695" text-anchor="middle" class="line-label">UPDATE · запись</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="90" y="205" width="260" height="130" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+    <rect x="505" y="190" width="345" height="160" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+    <rect x="1110" y="205" width="390" height="130" rx="18" fill="#f3e8ff" stroke="#9333ea" stroke-width="2.5"/>
+    <rect x="90" y="600" width="260" height="130" rx="18" fill="#f1f5f9" stroke="#64748b" stroke-width="2.5"/>
+    <rect x="505" y="535" width="425" height="245" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.8"/>
+    <rect x="1110" y="535" width="390" height="245" rx="20" fill="#dcfce7" stroke="#16a34a" stroke-width="2.8"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="220" y="258" class="node-title" fill="#075985">Клиент</text><text x="220" y="292" class="node-sub" fill="#0c4a6e">внешняя форма обращения</text>
+    <text x="677" y="251" class="node-title" fill="#92400e">Retool Workflows</text><text x="677" y="286" class="node-sub" fill="#78350f">Webhook trigger</text><text x="677" y="314" class="node-sub" fill="#78350f">валидация и обработка данных</text>
+    <text x="1305" y="258" class="node-title" fill="#6b21a8">Внешний сервис</text><text x="1305" y="292" class="node-sub" fill="#581c87">CRM / сервис уведомлений</text>
+    <text x="220" y="653" class="node-title" fill="#334155">Сотрудник</text><text x="220" y="687" class="node-sub" fill="#475569">служба поддержки</text>
+    <text x="717" y="590" class="node-title" fill="#1e3a8a">Retool App Builder</text><text x="717" y="642" class="node-sub" fill="#1e40af">Очередь обращений</text><text x="717" y="672" class="node-sub" fill="#1e40af">Карточка обращения · клиенты</text><text x="717" y="718" class="node-sub" fill="#1e40af">формы · фильтры · действия</text>
+    <text x="1305" y="620" class="node-title" fill="#166534">База данных</text><text x="1305" y="660" class="node-sub" fill="#14532d">Customers + Tickets</text><text x="1305" y="700" class="node-sub" fill="#14532d">хранение и обновление записей</text>
+  </g>
+  <text x="800" y="900" text-anchor="middle" class="subtitle">Стрелки показывают направление передачи данных и запросов между компонентами.</text>
+</svg>
